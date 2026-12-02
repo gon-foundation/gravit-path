@@ -3,7 +3,7 @@
 A verified route from who you are to what you are legally allowed to do, today.
 
 - `CANON.md`: what Gravit Path is, its six principles and its legal guardrails.
-- `rules/`: rule packs with a dated official source for every rule (United Kingdom, Switzerland).
+- `rules/`: rule packs with a dated official source for every rule (Switzerland, Czech Republic, Germany, Spain, Italy, Liechtenstein, Portugal, Singapore, United Kingdom).
 - `tools/check_rules.py`: refuses a verified rule without an official source and writes `rules/MANIFEST.json` (SHA-256 of each pack).
 
 ```bash

@@ -30,7 +30,7 @@ T = {
     ],
     "countries_h": "Länder",
     "countries_lead": "Ein Land geht erst online, wenn jede Aussage darüber eine Regel mit datierter amtlicher Quelle ist. Als Nächstes: Estland, Vereinigte Staaten.",
-    "country_names": {"uk": "Vereinigtes Königreich", "ch": "Schweiz", "li": "Liechtenstein", "de": "Deutschland", "it": "Italien", "sg": "Singapur"},
+    "country_names": {"uk": "Vereinigtes Königreich", "ch": "Schweiz", "li": "Liechtenstein", "de": "Deutschland", "it": "Italien", "sg": "Singapur", "es": "Spanien", "pt": "Portugal", "cz": "Tschechien"},
     "country_card": "{n} Regeln, {v} anhand amtlicher Quellen geprüft.", "see_them": "Ansehen",
     "rules_h": "Regeln, die Sie selbst prüfen können",
     "rules_lead": "Der Assistent antwortet nur aus veröffentlichten Regeln: heute {n}, davon {v} anhand amtlicher Quellen geprüft. Jede Regel zeigt ihre Quelle, ein Zitat und das Lesedatum. Wenn wir unsicher sind, sagen wir es.",

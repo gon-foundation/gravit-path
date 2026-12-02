@@ -16,7 +16,11 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 OFFICIAL = ("gov.uk", "admin.ch", "fedlex.admin.ch", "zh.ch", "be.ch", "sg.ch", "legislation.gov.uk", "gesetze.li", "llv.li",
             "gesetze-im-internet.de", "acra.gov.sg",
-            "notariato.it")  # Consiglio Nazionale del Notariato: the national public body of Italian notaries
+            "notariato.it",  # Consiglio Nazionale del Notariato: the national public body of Italian notaries
+            "boe.es",  # Boletín Oficial del Estado (Spain)
+            "pgdlisboa.pt",  # Procuradoria-Geral Regional de Lisboa, Public Prosecution Service (Portugal): consolidated law texts
+            "justica.gov.pt",  # Ministry of Justice (Portugal)
+            "e-sbirka.cz")  # e-Sbírka, official electronic Collection of Laws (Czech Republic)
 STATUSES = {"verified", "secondary", "needs_review"}
 REQUIRED = ("id", "form", "statement", "source", "status")
 

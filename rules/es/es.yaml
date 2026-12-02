@@ -1,0 +1,40 @@
+# Spain. Retrieved 2026-12-02 from the consolidated text of the Ley de Sociedades de Capital (Real Decreto Legislativo
+# 1/2010) published by the Boletín Oficial del Estado (boe.es). Quotes are the law text in Spanish.
+# status: verified = stated in the official text quoted; secondary = from non-official sources, confirm before use;
+#         needs_review = expected but not yet confirmed from an official source.
+- id: ES-SL-001
+  form: S.L.
+  statement: The share capital of a sociedad de responsabilidad limitada (S.L.) is at least EUR 1 (art. 4.1 Ley de Sociedades de Capital).
+  quote: "El capital de la sociedad de responsabilidad limitada no podrá ser inferior a un euro y se expresará precisamente en esa moneda."
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a4
+  status: verified
+- id: ES-SL-002
+  form: S.L.
+  statement: While the capital is below EUR 3,000, at least 20 % of the profit goes to the legal reserve until reserve and capital reach EUR 3,000; in a liquidation the members are jointly liable for the difference between EUR 3,000 and the subscribed capital (art. 4.1).
+  quote: "Mientras el capital de las sociedades de responsabilidad limitada no alcance la cifra de tres mil euros, se aplicarán las siguientes reglas: Deberá destinarse a la reserva legal una cifra al menos igual al 20 por ciento del beneficio hasta que dicha reserva junto con el capital social alcance el importe de tres mil euros."
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a4
+  status: verified
+- id: ES-SL-003
+  form: S.L.
+  statement: All shares (participaciones) are taken up and their nominal value paid in full when the deed of incorporation is signed (art. 78).
+  quote: "deberán estar íntegramente asumidas por los socios, e íntegramente desembolsado el valor nominal de cada una de ellas en el momento de otorgar la escritura de constitución de la sociedad"
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a78
+  status: verified
+- id: ES-SL-004
+  form: S.L.
+  statement: A single founder, a natural or a legal person, can form an S.L. (sociedad unipersonal, art. 12); this must be registered and stated on all documents and invoices (art. 13).
+  quote: "Se entiende por sociedad unipersonal de responsabilidad limitada o anónima: a) La constituida por un único socio, sea persona natural o jurídica."
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a12
+  status: verified
+- id: ES-SL-005
+  form: S.L.
+  statement: Formation requires a public deed (escritura pública) before a notary, which must be entered in the Commercial Register (Registro Mercantil) (art. 20).
+  quote: "La constitución de las sociedades de capital exigirá escritura pública, que deberá inscribirse en el Registro Mercantil."
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a20
+  status: verified
+- id: ES-SL-006
+  form: S.L.
+  statement: The company acquires legal personality only with its entry in the Commercial Register (art. 33).
+  quote: "Con la inscripción la sociedad adquirirá la personalidad jurídica que corresponda al tipo social elegido."
+  source: https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a33
+  status: verified
