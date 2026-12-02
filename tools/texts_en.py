@@ -32,7 +32,7 @@ T = {
     ],
     "countries_h": "Countries",
     "countries_lead": "A country goes live only when every statement about it is a rule with a dated official source. Next: Estonia, United States.",
-    "country_names": {"uk": "United Kingdom", "ch": "Switzerland", "li": "Liechtenstein", "de": "Germany", "it": "Italy", "sg": "Singapore"},
+    "country_names": {"uk": "United Kingdom", "ch": "Switzerland", "li": "Liechtenstein", "de": "Germany", "it": "Italy", "sg": "Singapore", "es": "Spain", "pt": "Portugal", "cz": "Czech Republic"},
     "country_card": "{n} rules, {v} verified against official sources.", "see_them": "See them",
     "rules_h": "Rules you can check yourself",
     "rules_lead": "The assistant answers only from published rules: {n} today, {v} verified against official sources. Each rule shows its source, a quote and the date it was read. When we are not sure, we say so.",

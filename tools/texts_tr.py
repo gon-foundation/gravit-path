@@ -30,7 +30,7 @@ T = {
     ],
     "countries_h": "Ülkeler",
     "countries_lead": "Bir ülke, hakkındaki her ifade tarihli resmi kaynağı olan bir kurala dönüştüğünde yayına girer. Sıradakiler: Estonya, Amerika Birleşik Devletleri.",
-    "country_names": {"uk": "Birleşik Krallık", "ch": "İsviçre", "li": "Lihtenştayn", "de": "Almanya", "it": "İtalya", "sg": "Singapur"},
+    "country_names": {"uk": "Birleşik Krallık", "ch": "İsviçre", "li": "Lihtenştayn", "de": "Almanya", "it": "İtalya", "sg": "Singapur", "es": "İspanya", "pt": "Portekiz", "cz": "Çekya"},
     "country_card": "{n} kural, {v} tanesi resmi kaynaklarla doğrulandı.", "see_them": "Gör",
     "rules_h": "Kendiniz kontrol edebileceğiniz kurallar",
     "rules_lead": "Asistan yalnızca yayımlanmış kurallarla yanıt verir: bugün {n} kural, {v} tanesi resmi kaynaklarla doğrulandı. Her kural kaynağını, bir alıntıyı ve okunduğu tarihi gösterir. Emin olmadığımızda bunu söyleriz.",

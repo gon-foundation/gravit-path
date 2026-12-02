@@ -4,10 +4,20 @@
   "sha256": "220c26fe5c7a582fc5b164bcc13ad2e6f6af73d75da569e5b76ccea24f743821",
   "verified": 6
  },
+ "rules/cz/cz.yaml": {
+  "rules": 7,
+  "sha256": "fa847e9ddd897f7cfb72ca8a3b6121919177e95a9673b20b9fc6fd76e9d9f204",
+  "verified": 7
+ },
  "rules/de/de.yaml": {
   "rules": 9,
   "sha256": "5d70304243696c17ddb2712ea54149455787a4032b2650ea615ec0142dc6c0cd",
   "verified": 9
+ },
+ "rules/es/es.yaml": {
+  "rules": 6,
+  "sha256": "8d310216000bc8a34f28bf66adb88ae2539373cce45212799ab4444a279178e9",
+  "verified": 6
  },
  "rules/it/it.yaml": {
   "rules": 7,
@@ -18,6 +28,11 @@
   "rules": 9,
   "sha256": "0e738764265ffe1d4e6a5885974a16e02ad988c5220ed4f84af66c77c6cc2198",
   "verified": 6
+ },
+ "rules/pt/pt.yaml": {
+  "rules": 7,
+  "sha256": "83eee878f84ffde0d9a36de6bbe860090f3ab56092a4e7688ebe2ba455d282bb",
+  "verified": 7
  },
  "rules/sg/sg.yaml": {
   "rules": 8,

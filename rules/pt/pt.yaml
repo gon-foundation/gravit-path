@@ -1,0 +1,47 @@
+# Portugal. Retrieved 2026-12-02. Law text: Código das Sociedades Comerciais (Decreto-Lei 262/86), consolidated text
+# published by the Procuradoria-Geral Regional de Lisboa of the Public Prosecution Service (pgdlisboa.pt). Procedure:
+# Ministry of Justice (justica.gov.pt). Quotes are in Portuguese.
+# status: verified = stated in the official text quoted; secondary = from non-official sources, confirm before use;
+#         needs_review = expected but not yet confirmed from an official source.
+- id: PT-LDA-001
+  form: Lda.
+  statement: The share capital of a sociedade por quotas (Lda.) is set freely in the articles; it is the sum of the members' quotas (art. 201 CSC).
+  quote: "O montante do capital social é livremente fixado no contrato de sociedade, correspondendo à soma das quotas subscritas pelos sócios."
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-LDA-002
+  form: Lda.
+  statement: Each quota has a nominal value of at least EUR 1 (art. 219(3) CSC).
+  quote: "Os valores nominais das quotas podem ser diversos, mas nenhum pode ser inferior a (euro) 1."
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-LDA-003
+  form: Lda.
+  statement: Contributions of work or services are not accepted; members declare that they have paid their contributions or will pay them by the end of the first financial year (art. 202 CSC).
+  quote: "os sócios devem declarar no acto constitutivo, sob sua responsabilidade, que já procederam à entrega do valor das suas entradas ou que se comprometem a entregar, até ao final do primeiro exercício económico, as respectivas entradas nos cofres da sociedade."
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-LDA-004
+  form: Lda.
+  statement: The articles are made in writing, with the signatures of the founders recognised in person, unless a more solemn form is required for assets contributed (art. 7(1) CSC).
+  quote: "O contrato de sociedade deve ser reduzido a escrito e as assinaturas dos seus subscritores devem ser reconhecidas presencialmente"
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-LDA-005
+  form: Lda.
+  statement: A company has legal personality from the date of the definitive registration of its articles (art. 5 CSC).
+  quote: "As sociedades gozam de personalidade jurídica e existem como tais a partir da data do registo definitivo do contrato pelo qual se constituem"
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-UNIP-001
+  form: Unipessoal Lda.
+  statement: A single member, a natural or a legal person, can form a sociedade unipessoal por quotas and holds all of its capital (art. 270-A CSC).
+  quote: "A sociedade unipessoal por quotas é constituída por um sócio único, pessoa singular ou colectiva, que é o titular da totalidade do capital social."
+  source: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=524&tabela=leis
+  status: verified
+- id: PT-ENH-001
+  form: Lda. / Unipessoal Lda. (Empresa na Hora)
+  statement: At an Empresa na Hora desk a company is formed in one visit with all members present; the articles are signed from pre-approved models and the commercial registration is made at once.
+  quote: "No balcão Empresa na Hora é feito o pacto da sociedade e assinado por todos os sócios da empresa, e o registo comercial ."
+  source: https://justica.gov.pt/Servicos/Empresa-na-hora
+  status: verified

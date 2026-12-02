@@ -30,7 +30,7 @@ T = {
     ],
     "countries_h": "Países",
     "countries_lead": "Um país só é publicado quando cada afirmação sobre ele é uma regra com uma fonte oficial datada. Próximos: Estónia, Estados Unidos.",
-    "country_names": {"uk": "Reino Unido", "ch": "Suíça", "li": "Liechtenstein", "de": "Alemanha", "it": "Itália", "sg": "Singapura"},
+    "country_names": {"uk": "Reino Unido", "ch": "Suíça", "li": "Liechtenstein", "de": "Alemanha", "it": "Itália", "sg": "Singapura", "es": "Espanha", "pt": "Portugal", "cz": "Chéquia"},
     "country_card": "{n} regras, {v} verificadas em fontes oficiais.", "see_them": "Ver",
     "rules_h": "Regras que pode verificar sozinho",
     "rules_lead": "O assistente responde apenas com regras publicadas: hoje {n}, das quais {v} verificadas em fontes oficiais. Cada regra mostra a fonte, uma citação e a data em que foi lida. Quando não temos certeza, dizemo-lo.",

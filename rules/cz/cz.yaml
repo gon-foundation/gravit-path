@@ -1,0 +1,46 @@
+# Czech Republic. Retrieved 2026-12-02 from e-Sbírka (e-sbirka.cz), the official electronic Collection of Laws:
+# Act No. 90/2012 Coll. on Business Corporations and Act No. 89/2012 Coll., the Civil Code. Quotes are in Czech.
+# status: verified = stated in the official text quoted; secondary = from non-official sources, confirm before use;
+#         needs_review = expected but not yet confirmed from an official source.
+- id: CZ-SRO-001
+  form: s.r.o.
+  statement: The minimum contribution of a member of a společnost s ručením omezeným (s.r.o.) is CZK 1, unless the articles set a higher amount (§ 142 Act 90/2012).
+  quote: "Minimální výše vkladu je 1 Kč, ledaže společenská smlouva určí, že výše vkladu je vyšší."
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-002
+  form: s.r.o.
+  statement: Before the application for entry in the Commercial Register is filed, any share premium is paid in full and at least 30 % of each cash contribution (§ 148 Act 90/2012).
+  quote: "Před podáním návrhu na zápis společnosti do obchodního rejstříku se splatí celé vkladové ážio a na každý peněžitý vklad nejméně jeho 30 %."
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-003
+  form: s.r.o.
+  statement: Contributions are paid within the period set in the articles, at the latest within 5 years of the company coming into existence (§ 150(1) Act 90/2012).
+  quote: "Společník splní vkladovou povinnost ve lhůtě určené společenskou smlouvou, nejpozději však do 5 let ode dne vzniku společnosti"
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-004
+  form: s.r.o.
+  statement: The articles of a capital company require the form of a public instrument, in practice a notarial deed; a single founder uses a deed of foundation in the same form (§ 8 Act 90/2012).
+  quote: "Společenská smlouva, kterou se zakládá kapitálová společnost, vyžaduje formu veřejné listiny."
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-005
+  form: s.r.o.
+  statement: A single founder can form an s.r.o. (§ 11(1) Act 90/2012).
+  quote: "Kapitálovou společnost může založit jediný zakladatel."
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-006
+  form: s.r.o.
+  statement: Members are jointly liable for the company's debts up to the amount of their contributions not yet paid, as recorded in the Commercial Register (§ 132(1) Act 90/2012).
+  quote: "za jejíž dluhy ručí společníci společně a nerozdílně do výše, v jaké nesplnili vkladové povinnosti podle stavu zapsaného v obchodním rejstříku"
+  source: https://www.e-sbirka.cz/sb/2012/90
+  status: verified
+- id: CZ-SRO-007
+  form: s.r.o.
+  statement: A legal person entered in a public register comes into existence on the day of its entry (§ 126(1) Civil Code, Act 89/2012).
+  quote: "Právnická osoba vzniká dnem zápisu do veřejného rejstříku."
+  source: https://www.e-sbirka.cz/sb/2012/89
+  status: verified
