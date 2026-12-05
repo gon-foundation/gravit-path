@@ -125,7 +125,7 @@ def page(lang, sub, title, desc, nav, body):
     items += f'<li class="langs">{langs}</li>'
     header = f'''<div class="page">
   <header>
-    <a class="logo" href="{home or './'}" aria-label="Gravit Path">
+    <a class="logo" href="https://gravitopennetwork.org/" aria-label="Gravit Open Network">
     <img class="astra" src="{root}img/logo-gon-162.webp" srcset="{root}img/logo-gon-162.webp 1x, {root}img/logo-gon-324.webp 2x, {root}img/logo-gon-486.webp 3x" width="108" height="162" alt="" decoding="async" fetchpriority="high" />
     
     </a>
