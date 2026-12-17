@@ -149,7 +149,7 @@ def index(p, T, lang):
     tag = {"rules": f' <span class="tag t-plan">{E(T["tag_rules"])}</span>', "planned": f' <span class="tag t-warn">{E(T["tag_planned"])}</span>', "": ""}
     paths = "".join(f'<div class="card"><span class="rule">{E(a)}</span><h3>{E(b)}</h3><p>{E(c)}{tag[s]}</p></div>' for a, b, c, s in T["paths"])
     countries = "".join(
-        f'<div class="card"><span class="rule">{k.upper()}</span><h3>{E(T["country_names"][k])}</h3><p>'
+        f'<div class="card country"><img class="flag" src="/img/flags/{k}.svg" width="32" height="24" alt="" loading="lazy" decoding="async"><span class="rule">{k.upper()}</span><h3>{E(T["country_names"][k])}</h3><p>'
         f'{E(T["country_card"].format(n=len(rs), v=sum(1 for r in rs if r["status"] == "verified")))} '
         f'<a href="rules/#{k}">{E(T["see_them"])}</a></p></div>' for k, rs in p.items())
     sample = [r for rs in p.values() for r in rs if r["status"] == "verified"][:3]
